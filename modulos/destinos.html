@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Destinos EGTourism</title>
+    <!-- Iconos de font Awezone -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/destinos.css">
+</head>
+<body>
+     <!-- ========== NAVBAR ========== -->
+    <header class="navbar">
+        <div class="contenedor">
+            <nav class="navbar-inner">
+
+                <!-- Logo -->
+                <a href="../index.html" class="logo">
+                    <div class="logo-icono"><i class="fa-solid fa-earth-africa"></i></div>
+                    EGTourism
+                </a>
+
+                <!-- Links escritorio -->
+                <div class="nav-links">
+                    <a href="../index.html" class="nav-link">Inicio</a>
+                    <a href="destinos.html" class="nav-link">Destinos</a>
+                    <a href="visados.html" class="nav-link">Visados</a>
+                    <a href="#" class="nav-link">Directorio</a>
+                    <a href="#" class="nav-link">Experiencias</a>
+                </div>
+
+                <!-- Idiomas -->
+                <div class="dest-idioma">
+                    <div class="idioma-selector">
+                        <button class="btn-idioma activo">ES</button>
+                        <button class="btn-idioma">EN</button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== HERO DE PÁGINA ========== -->
+  <section class="page-hero">
+    <div class="contenedor">
+      <div class="page-hero-inner">
+        <h1 data-i18n="nav_destinos">Destinos en Guinea Ecuatorial</h1>
+        <p>Explora parques nacionales, playas vírgenes, ciudades y cultura tradicional.</p>
+      </div>
+    </div>
+    
+  </section>
+
+  <div class="contenedor">
+    <!-- Filtros -->
+    <div class="filtros-bar">
+      <button class="btn-filtro activo" data-filtro="todos"><i class="fa-solid fa-earth-africa"></i>  Todos</button>
+      <button class="btn-filtro" data-filtro="parque"><i class="fa-solid fa-tree"></i>  Parques</button>
+      <button class="btn-filtro" data-filtro="playa"><i class="fa-solid fa-umbrella-beach"></i>  Playas</button>
+      <button class="btn-filtro" data-filtro="ciudad"><i class="fa-solid fa-city"></i>  Ciudades</button>
+      <button class="btn-filtro" data-filtro="cultura"><i class="fa-solid fa-theater-masks"></i>  Cultura</button>
+    </div>
+
+    <!-- Grid de destinos -->
+    <div class="destinos-grid">
+
+      <!-- MONTE ALÉN -->
+      <div class="destino-card" data-categoria="parque">
+        <div class="destino-img">
+          <img
+            src="../imagenes/MonteAlen.jpg"
+            alt="Parque Nacional Monte Alén"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-parque"><i class="fa-solid fa-tree"></i> Parque Nacional</span>
+        </div>
+        <div class="destino-info">
+          <h3>Parque Nacional Monte Alén</h3>
+          <p>El corazón verde de Guinea Ecuatorial. 140.000 hectáreas de selva tropical con gorilas, elefantes y chimpancés.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Región Continental</span>
+              <span class="tag">Fauna silvestre</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SIPOPO -->
+      <div class="destino-card" data-categoria="playa">
+        <div class="destino-img">
+          <img
+            src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=75"
+            alt="Playa de Sipopo"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-playa"><i class="fa-solid fa-umbrella-beach"></i> Playa</span>
+        </div>
+        <div class="destino-info">
+          <h3>Playa de Sipopo</h3>
+          <p>La playa más conocida de Malabo. Arena blanca, aguas cálidas del Atlántico y el complejo Sipopo Congress.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Isla de Bioko</span>
+              <span class="tag">Todo el año</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CORISCO -->
+      <div class="destino-card" data-categoria="playa">
+        <div class="destino-img">
+          <img
+            src="https://images.unsplash.com/photo-1559494007-9f5847c49d94?w=600&q=75"
+            alt="Isla de Corisco"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-playa"><i class="fa-solid fa-island-tropical"></i> Isla</span>
+        </div>
+        <div class="destino-info">
+          <h3>Isla de Corisco</h3>
+          <p>Paraíso tropical aislado en el Atlántico. Playas vírgenes, arrecifes de coral y tortugas marinas.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Golfo de Guinea</span>
+              <span class="tag">Buceo</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- MALABO -->
+      <div class="destino-card" data-categoria="ciudad">
+        <div class="destino-img">
+          <img
+            src="../imagenes/ILoveEG.jpg"
+            alt="Malabo, capital de Guinea Ecuatorial"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-ciudad"><i class="fa-solid fa-city"></i> Capital</span>
+        </div>
+        <div class="destino-info">
+          <h3>Malabo</h3>
+          <p>La capital en la isla de Bioko. Arquitectura colonial española, catedral histórica, vida nocturna y cultura local.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Isla de Bioko</span>
+              <span class="tag">Vuelos directos</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- BATA -->
+      <div class="destino-card" data-categoria="ciudad">
+        <div class="destino-img">
+          <img
+            src="../imagenes/BataPilar.webp"
+            alt="Bata, Guinea Ecuatorial"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-ciudad"><i class="fa-solid fa-city"></i> Ciudad</span>
+        </div>
+        <div class="destino-info">
+          <h3>Bata</h3>
+          <p>La ciudad más grande del país en tierra firme. Puerta de acceso a Monte Alén, la cultura Fang y el interior continental.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Río Muni</span>
+              <span class="tag">Cultura Fang</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CIUDAD DE LA PAZ -->
+      <div class="destino-card" data-categoria="ciudad">
+        <div class="destino-img">
+          <img
+            src="../imagenes/GHDjibloho.webp"
+            alt="Ciudad de la Paz"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-ciudad"><i class="fa-solid fa-city"></i> Nueva ciudad</span>
+        </div>
+        <div class="destino-info">
+          <h3>Ciudad de la Paz</h3>
+          <p>La nueva capital administrativa de Guinea Ecuatorial. Arquitectura moderna y planificación urbana vanguardista en la selva.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Djibloho</span>
+              <span class="tag">Arquitectura</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- PICO BASILE -->
+      <div class="destino-card" data-categoria="parque">
+        <div class="destino-img">
+          <img
+            src="../imagenes/ExperienciaTurist.jpg"
+            alt="Pico Basile, Guinea Ecuatorial"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-parque"><i class="fa-solid fa-mountain"></i> Volcán</span>
+        </div>
+        <div class="destino-info">
+          <h3>Pico Basile</h3>
+          <p>El punto más alto de Guinea Ecuatorial con 3.011 metros. Senderismo, paisajes de niebla y vistas únicas sobre el Atlántico.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Isla de Bioko</span>
+              <span class="tag">Senderismo</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- RESERVA CIENTÍFICA DE LUBA -->
+      <div class="destino-card" data-categoria="parque">
+        <div class="destino-img">
+          <img
+            src="../imagenes/vistaEpir.jpg"
+            alt="Reserva de Luba"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-parque"><i class="fa-solid fa-water"></i> Reserva marina</span>
+        </div>
+        <div class="destino-info">
+          <h3>Reserva Científica de Luba</h3>
+          <p>Santuario de tortugas marinas en el sur de Bioko. Una de las mayores concentraciones de anidación en África occidental.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Sur de Bioko</span>
+              <span class="tag">Tortugas marinas</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- CULTURA BUBI -->
+      <div class="destino-card" data-categoria="cultura">
+        <div class="destino-img">
+          <img
+            src="../imagenes/culturaBB1.jpeg.webp"
+            alt="Cultura Bubi de Guinea Ecuatorial"
+            loading="lazy"
+          />
+          <span class="destino-categoria cat-cultura"><i class="fa-solid fa-theater-masks"></i> Cultura</span>
+        </div>
+        <div class="destino-info">
+          <h3>Cultura Bubi — Bioko</h3>
+          <p>La cultura tradicional de la isla de Bioko. Festivales, danzas ancestrales, artesanía y gastronomía local auténtica.</p>
+          <div class="destino-footer">
+            <div class="destino-tags">
+              <span class="tag">Isla de Bioko</span>
+              <span class="tag">Tradición</span>
+            </div>
+            <a href="#" class="btn btn-sm btn-verde">Ver más</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  </div>
+<!-- ========== FOOTER ========== -->
+
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-caja">
+
+        <div>
+          <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icono"><i class="fa-solid fa-earth-africa"></i></div>
+                    EGTourism
+                </a>
+          <p> Descubre el corazón verde de África</p>
+        </div>
+
+        <div>
+          <h4>Explorar</h4>
+          <a href="destinos.html"  class="footer-link">Destinos</a>
+          <a href="visados.html"   class="footer-link">Visados</a>
+          <a href="#"              class="footer-link">Directorio</a>
+          <a href="#"              class="footer-link">Experiencias</a>
+        </div>
+
+        <div>
+          <h4>Información</h4>
+          <a href="#" class="footer-link">info@egtourism.gq</a>
+          <a href="#" class="footer-link">+240 222 318 646</a>
+          <a href="#" class="footer-link">Registrar tu negocio</a>
+          <a href="#" class="footer-link">Política de privacidad</a>
+        </div>
+
+      </div>
+      <div class="footer-copy">
+        © 2025 EGTourism. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

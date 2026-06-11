@@ -1,0 +1,536 @@
+
+/* --- Variables de color y diseño --- */ 
+:root {
+  --verde:        #1B5E35;
+  --verde-medio:  #2D8653; 
+  --verde-claro:  #E8F5EE;
+  --dorado:       #C8871A;
+  --dorado-claro: #FDF3E2;
+  --azul:         #2166b9;
+  --rojo-ge:      #A52A2A;
+  --arena:        #FAF7F2;
+  --texto:        #1A1A1A;
+  --texto-medio:  #4A4A4A;
+  --texto-suave:  #888888;
+  --borde:        #d8c2a8;
+  --blanco:       #FFFFFF;
+
+  --radio-sm:   8px;
+  --radio-md:   12px;
+  --radio-lg:   20px;
+  --radio-xl:   28px;
+
+  --sombra-sm: 0 1px 4px rgba(0,0,0,0.07);
+  --sombra-md: 0 4px 16px rgba(0,0,0,0.09);
+  --sombra-lg: 0 12px 36px rgba(0,0,0,0.12);
+
+  --font-display: 'Playfair Display', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+
+  --transicion: all 0.25s ease;
+}
+
+/* --- Reset y base --- */
+*{
+   box-sizing: border-box;
+   margin: 0; 
+   padding: 0; 
+}
+body{
+  font-family: var(--font-body);
+  color: var(--texto);
+  background-color: var(--arena);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+.contenedor{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/*====================================================
+ BARRA DE NAVEGACION
+======================================================*/
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255,255,255,0.96);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--borde);
+}
+
+.navbar-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 66px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-display);
+  font-size: 22px;
+  color: var(--verde);
+  font-weight: 700;
+  text-decoration: none;
+}
+.logo-icono {
+  width: 36px;
+  height: 36px;
+  background: var(--verde);
+  border-radius: var(--radio-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+.nav-link {
+  padding: 8px 14px;
+  border-radius: var(--radio-sm);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--texto-medio);
+  transition: var(--transicion);
+  text-decoration: none;
+}
+
+.nav-link:hover{
+  background: var(--verde-claro);
+  color: var(--verde);
+}
+.nav-link.activo{
+  background: var(--verde-claro);
+  color: var(--verde);
+}
+
+/* :::::Selector de idioma :::::*/
+
+.idioma-selector {
+  display: flex;
+  gap: 4px;
+  align-items: center;
+}
+.btn-idioma {
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--texto-suave);
+  transition: var(--transicion);
+  border-color: transparent;
+  background-color:var(--blanco);
+}
+.btn-idioma:hover  { 
+  background: var(--verde-claro);
+  color: var(--verde); 
+}
+.btn-idioma.activo { 
+  background: var(--verde); 
+  color: white; 
+}
+.btn-sm {
+  padding: 9px 18px;
+  font-size: 13px;
+  border-radius: var(--radio-sm);
+}
+
+/* ============================================
+   ENUNCIADO — PORTADA PRINCIPAL
+   ============================================ */
+.hero {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+  margin: 0px 10px;
+  animation: slider 10s linear infinite;
+}
+
+/* Patrón decorativo de fondo */
+.hero::before {
+  content: '';
+  position: absolute;
+  background:
+    radial-gradient(ellipse 60% 60% at 70% 30%, rgba(200,135,26,0.18) 0%, transparent 60%),
+    radial-gradient(ellipse 40% 40% at 20% 70%, rgba(255,255,255,0.06) 0%, transparent 50%);
+}
+
+.hero-contenido {
+  position: relative;
+  z-index: 2;
+  max-width: 700px;
+  padding: 80px 24px;
+}
+
+.hero-etiqueta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 16px;
+  border-radius: 30px;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(4px);
+  border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.9);
+  font-size: 13px;
+  margin-bottom: 28px;
+  animation: fadeInUp 0.6s ease both;
+}
+.hero h1{
+  font-family: var(--font-display);
+  font-size: 60px;
+  font-weight: 700;
+  color: white;
+  line-height: 1.1;
+  margin-bottom: 14px;
+  animation: fadeInUp 0.7s 0.1s ease both;
+}
+.hero-sub {
+  font-size: 28px;
+  color: rgba(255,255,255,0.75);
+  font-weight: 300;
+  margin-bottom: 18px;
+  animation: fadeInUp 0.7s 0.2s ease both;
+}
+
+.hero-desc {
+  font-size: 17px;
+  color: rgba(255,255,255,0.65);
+  max-width: 560px;
+  line-height: 1.7;
+  margin-bottom: 36px;
+  animation: fadeInUp 0.7s 0.3s ease both;
+}
+
+/* ============================================
+   BOTONES
+   ============================================ */
+.hero-botones {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  animation: fadeInUp 0.7s 0.4s ease both;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 14px 26px;
+  border-radius: var(--radio-md);
+  font-size: 15px;
+  font-weight: 600;
+  border: 2px solid transparent;
+  text-decoration: none;
+}
+
+.btn-primario {
+  background: white;
+  color: var(--verde);
+  box-shadow: var(--sombra-md);
+}
+.btn-primario:hover {
+  background: var(--verde-claro);
+  transform: translateY(-2px);
+  box-shadow: var(--sombra-lg);
+}
+
+.btn-secundario {
+  background: transparent;
+  color: white;
+  border-color: rgba(255,255,255,0.5);
+}
+.btn-secundario:hover {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.8);
+  transform: translateY(-2px);
+}
+
+
+/* ===============================
+   ESTADÍSTICAS
+   ============================================ */
+.datos-section {
+  padding: 40px 0;
+  background: white;
+  border-bottom: 1px solid var(--borde);
+}
+
+.datos-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0;
+}
+
+.datos-item {
+  text-align: center;
+  padding: 24px 16px;
+  border-right: 2px solid var(--borde);
+}
+.datos-icono {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--verde);
+  color: var(--verde);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+  font-size: 22px;
+}
+
+.datos-numero {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--verde);
+}
+
+.datos-etiqueta {
+  font-size: 13px;
+  color: var(--texto-suave);
+  margin-top: 4px;
+}
+.datos-icono {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--verde-claro);
+  color: var(--verde);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 10px;
+  font-size: 22px;
+}
+
+.datos-numero {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--verde);
+  line-height: 1;
+}
+
+.datos-etiqueta {
+  font-size: 13px;
+  color: var(--texto-suave);
+  margin-top: 4px;
+}
+
+/* ============================================
+   MÓDULOS 
+   =================================*/
+.modulos-section {
+  padding: 80px 0px;
+}
+.seccion-titulo {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--texto);
+  margin-bottom: 8px;
+}
+
+.modulos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.modulo-card {
+  background: white;
+  border-radius: var(--radio-xl);
+  padding: 32px 28px;
+  border: 1px solid var(--borde);
+  transition: var(--transicion);
+  cursor: pointer;
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.modulo-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--sombra-lg);
+  border-color: transparent;
+}
+
+.modulos-grid .destinos {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+     url('../imagenes/vistaPicoBasile.jpg');
+  color: white;
+  background-size: cover;
+  background-position: center;
+  border-color: transparent;
+}
+.modulos-grid .visados {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+     url('../imagenes/aeropuertmalabo.png');
+  color: white;
+  background-size: cover;
+  background-position: center;
+  border-color: transparent;
+}
+
+.modulos-grid .directorio {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+     url('../imagenes/sofitelSipopo.jpg');
+  color: white;
+  background-size: cover;
+  background-position: center;
+  border-color: transparent;
+}
+.modulos-grid .experiencias {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), 
+     url('../imagenes/ExperienciaTurist.jpg');
+  color: white;
+  background-size: cover;
+  background-position: center;
+  border-color: transparent;
+}
+
+.modulo-icono {
+  width: 52px;
+  height: 52px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  margin-bottom: 18px;
+  background: var(--verde-claro);
+  color: var(--verde);
+}
+.modulo-card h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.modulo-card p {
+  font-size: 14px;
+  color: var(--blanco);
+}
+
+.modulo-arrow {
+  display: inline-flex; 
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-top: 16px;
+  opacity: 0;
+  transition: var(--transicion);
+}
+.modulo-card:hover .modulo-arrow { 
+  opacity: 1; 
+  transform: translateX(20px); 
+}
+
+/* ============================
+   BANNER OFFLINE (PWA)
+   ===================================== */
+.banner-offline {
+  background: linear-gradient(300deg, var(--verde) 0%, var(--verde-medio) 50%);
+  border-radius: 28px;
+  padding: 36px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin: 0 0 60px;
+  color: white;
+  flex-wrap: wrap;
+} 
+
+.banner-offline h3 { font-size: 20px; 
+  font-weight: 600; margin-bottom: 6px; 
+}
+.banner-offline p  { font-size: 14px; 
+  color: rgba(255,255,255,0.75); 
+  line-height: 1.6; max-width: 500px; 
+}
+
+/* ============================================
+   FOOTER
+   ============================================ */
+.footer {
+  background: #111;
+  color: #aaa;
+  padding: 60px 0 24px;
+}
+
+.footer-caja {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 40px;
+  margin-bottom: 40px;
+}
+
+.footer-link{
+  color: var(--font-body);
+  text-decoration: none;
+}
+
+.footer p { 
+  font-size: 13px; 
+  line-height: 1.7; 
+}
+.footer h4 { 
+  color: white; 
+  font-size: 14px; 
+  font-weight: 600; 
+  margin-bottom: 16px; 
+}
+.footer-link { 
+  display: block; 
+  font-size: 13px; 
+  margin-bottom: 10px; 
+  transition: color 0.2s; 
+}
+.footer-link:hover { 
+  color: white; 
+}
+
+.footer-copy {
+  border-top: 1px solid #222;
+  padding-top: 24px;
+  text-align: center;
+  font-size: 12px;
+  color: #555;
+}
+
+
+/* ============================================
+   MIS ANIMACIONES
+   ============================================ */
+/* Baner de Inicio */
+
+@keyframes slider {
+  0% { background-image: 
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('../imagenes/bata2.jpeg'); }
+  50% { background-image: 
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('../imagenes/BataPilar.webp'); }
+  100% { background-image: 
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url('../imagenes/catedralMalabo.jpg'); }
+}

@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EGTourism — EG</title>
+    <link rel="stylesheet" href="./css/style.css">
+    <!-- Iconos de la tabla-->
+     <link rel="stylesheet" href="./css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+     <!-- ========== NAVBAR ========== -->
+    <header class="navbar">
+        <div class="contenedor">
+            <nav class="navbar-inner">
+
+                <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icono"><i class="fa-solid fa-earth-africa"></i></div>
+                    EGTourism
+                </a>
+
+                <!-- Links escritorio -->
+                <div class="nav-links">
+                    <a href="./index.html" class="nav-link">Inicio</a>
+                    <a href="./modulos/destinos.html" class="nav-link">Destinos</a>
+                    <a href="./modulos/visados.html" class="nav-link">Visados</a>
+                    <a href="#" class="nav-link">Directorio</a>
+                    <a href="#" class="nav-link">Experiencias</a>
+                </div>
+
+                <!-- Idiomas + hamburguesa -->
+                <div style="display:flex;align-items:center;gap:12px;">
+                    <div class="idioma-selector">
+                        <button class="btn-idioma activo">ES</button>
+                        <button class="btn-idioma">EN</button>
+                    </div>
+                    <button class="btn-menu" id="btn-menu" aria-expanded="false" aria-label="Abrir menú">
+                        <i class="ti ti-menu-2"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ========== PRIMER ENUNCIADO BANER ========== -->
+    <section class="hero">
+        <div class="contenedor">
+            <div class="hero-contenido">
+
+                <div class="hero-etiqueta">
+                    <i class="fa-solid fa-earth-africa"></i> El único país hispanohablante de África
+                </div>
+
+                <h1>Descubre Guinea Ecuatorial</h1>
+
+                <p class="hero-sub">El corazón verde de África</p>
+
+                <p class="hero-desc">
+                    Naturaleza virgen, playas paradisíacas, cultura viva y una hospitalidad única.
+                    Tu aventura comienza aquí.
+                </p>
+
+                <div class="hero-botones">
+                    <a href="./modulos/destinos.html" class="btn btn-primario" >
+                        → Explorar destinos
+                    </a>
+                    <a href="./modulos/visados.html" class="btn btn-secundario" >
+                        → Información de visados
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ========== ESTADÍSTICAS ========== -->
+  <section class="datos-section">
+    <div class="contenedor">
+      <div class="datos-grid">
+        <div class="datos-item">
+          <div class="datos-icono"><i class="fa-solid fa-tree"></i></div>
+          <div class="datos-numero">13</div>
+          <div class="datos-etiqueta">Parques nacionales</div>
+        </div>
+        <div class="datos-item">
+          <div class="datos-icono"><i class="fa-solid fa-umbrella-beach"></i></div>
+          <div class="datos-numero">30+</div>
+          <div class="datos-etiqueta">Playas</div>
+        </div>
+        <div class="datos-item">
+          <div class="datos-icono"><i class="fa-solid fa-crow"></i></div>
+          <div class="datos-numero">1.400+</div>
+          <div class="datos-etiqueta">Especies endémicas</div>
+        </div>
+        <div class="datos-item">
+          <div class="datos-icono">🗣</div>
+          <div class="datos-numero">3</div>
+          <div class="datos-etiqueta">Idiomas oficiales</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MÓDULOS ========== -->
+  <section class="modulos-section">
+    <div class="contenedor">
+
+      <h2 class="seccion-titulo">
+        Todo lo que necesitas para tu viaje
+      </h2>
+
+      <div class="modulos-grid">
+
+        <a href="modulos/destinos.html" class="modulo-card destinos">
+          <div class="modulo-icono"><i class="fa-solid fa-map"></i></div>
+          <h3>Guía de destinos</h3>
+          <p>Parques nacionales, playas vírgenes, ciudades históricas y cultura tradicional.</p>
+          <div class="modulo-arrow">Explorar →</div>
+        </a>
+
+        <a href="modulos/visados.html" class="modulo-card visados">
+          <div class="modulo-icono"><i class="fa-solid fa-file-invoice"></i></div>
+          <h3>Visados y requisitos</h3>
+          <p>Todo sobre cómo entrar al país: documentos, embajadas y requisitos sanitarios.</p>
+          <div class="modulo-arrow">Consultar →</div>
+        </a>
+
+        <a href="#aaaaaaa" class="modulo-card directorio">
+          <div class="modulo-icono"><i class="fa-solid fa-hotel"></i></div>
+          <h3>Directorio de servicios</h3>
+          <p>Hoteles, restaurantes, guías certificados y empresas de transporte.</p>
+          <div class="modulo-arrow">Ver directorio →</div>
+        </a>
+
+        <a href="#aaaaaaa" class="modulo-card experiencias">
+          <div class="modulo-icono" ><i class="fa-solid fa-compass"></i></div>
+          <h3>Experiencias y reservas</h3>
+          <p >Tours, excursiones, artesanías y actividades únicas en Guinea Ecuatorial.</p>
+          <div class="modulo-arrow" >Reservar →</div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+   <!-- ========== BANNER PWA OFFLINE ========== -->
+  <section class="contenedor">
+    <div class="banner-offline">
+      <div>
+        <h3><i class="fa-solid fa-mobile-screen-button"></i> Disponible sin conexión</h3>
+        <p>
+          Instala EGTourism en tu teléfono y accede a destinos y visados aunque no tengas WiFi.
+          Ideal para zonas remotas de Guinea Ecuatorial.
+        </p>
+      </div>
+      <button class="btn btn-primario btn-sm">
+        Añadir a pantalla de inicio
+      </button>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-caja">
+
+        <div>
+          <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icono"><i class="fa-solid fa-earth-africa"></i></div>
+                    EGTourism
+                </a>
+          <p> Descubre el corazón verde de África</p>
+        </div>
+
+        <div>
+          <h4>Explorar</h4>
+          <a href="modulos/destinos.html"  class="footer-link">Destinos</a>
+          <a href="modulos/visados.html"   class="footer-link">Visados</a>
+          <a href="#"              class="footer-link">Directorio</a>
+          <a href="#"              class="footer-link">Experiencias</a>
+        </div>
+
+        <div>
+          <h4>Información</h4>
+          <a href="#" class="footer-link">info@egtourism.gq</a>
+          <a href="#" class="footer-link">+240 222 318 646</a>
+          <a href="#" class="footer-link">Registrar tu negocio</a>
+          <a href="#" class="footer-link">Política de privacidad</a>
+        </div>
+
+      </div>
+      <div class="footer-copy">
+        © 2025 EGTourism. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+  
+  <script src="./js/script.js"></script>
+</body>
+
+</html>

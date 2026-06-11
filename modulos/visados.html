@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>consulta de visados para EG</title>
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/visados.css">
+</head>
+<body>
+      <!-- ========== NAVBAR ========== -->
+    <header class="navbar">
+        <div class="contenedor">
+            <nav class="navbar-inner">
+
+                <!-- Logo -->
+                <a href="../index.html" class="logo">
+                    <div class="logo-icono"><i class="fa-solid fa-earth-africa"></i></div>
+                    EGTourism
+                </a>
+
+                <!-- Links escritorio -->
+                <div class="nav-links">
+                    <a href="../index.html" class="nav-link">Inicio</a>
+                    <a href="destinos.html" class="nav-link">Destinos</a>
+                    <a href="visados.html" class="nav-link">Visados</a>
+                    <a href="#" class="nav-link">Directorio</a>
+                    <a href="#" class="nav-link">Experiencias</a>
+                </div>
+
+                <!-- Idiomas + hamburguesa -->
+                <div class="dest-idioma">
+                    <div class="idioma-selector">
+                        <button class="btn-idioma activo">ES</button>
+                        <button class="btn-idioma">EN</button>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+      <!-- ========== HERO AZUL ========== -->
+  <section class="page-hero visa-hero">
+    <div class="contenedor">
+      <div class="page-hero-inner">
+        <p style="font-size:13px;color:rgba(255,255,255,0.6);margin-bottom:8px;">
+          <a href="../index.html" style="color:rgba(255,255,255,0.6);">Inicio</a> › Visados
+        </p>
+        <h1>Visados y requisitos de entrada</h1>
+        <p>Selecciona tu país para ver exactamente qué necesitas para viajar a Guinea Ecuatorial.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTENIDO ========== -->
+  <div class="contenedor">
+
+    <!-- Selector de país -->
+    <div class="menu-visa">
+      <h2>¿De qué país vienes?</h2>
+      <p>Selecciona tu país de origen y verás al instante los documentos y requisitos exactos.</p>
+
+      <select class="select-pais" id="select-pais">
+        <option value="">— Selecciona tu país de origen —</option>
+        <optgroup label="América">
+          <option value="eeuu">🇺🇸 Estados Unidos</option>
+        </optgroup>
+        <optgroup label="Europa">
+          <option value="espana">🇪🇸 España</option>
+          <option value="francia">🇫🇷 Francia</option>
+          <option value="alemania">🇩🇪 Alemania</option>
+        </optgroup>
+        <optgroup label="África">
+          <option value="camerun">🇨🇲 Camerún (CEMAC)</option>
+        </optgroup>
+      </select>
+
+      <!-- Resultado dinámico -->
+      <div class="resultado-visa" id="resultado-visa"></div>
+    </div>
+
+    <div class="contenedor">
+      <div class="resultado-visa" id="resultado-visa">
+        <h2>US Estados Unidos</h2>
+        <div class="req-visa">
+          <h1> Solicitarlo en la Embajada de Guinea Ecuatorial en Washington DC. Tiempo de tramitación: 5-10 días hábiles</h1>
+        </div>
+        <div class="datos-visa">
+          <div>
+            <h3>DURACIÓN</h3>
+            <p>Visa de turista: 30 días (prorrogable a 90 días)</p>
+          </div>
+          <div>
+            <h3>COSTE</h3>
+            <p>Visa de turista: $100 USD (pago en efectivo en la embajada)</p>
+          </div>
+          <div>
+            <h3>REQUISITOS</h3>
+            <p>8 documentos</p>
+          </div>
+
+        </div>
+        <div>
+          <h3>DOCUMENTOS REQUERIDOS</h3>
+          <ul>
+            <li>Pasaporte válido con al menos 6 meses de vigencia</li>
+            <li>Formulario de solicitud de visa completado</li>
+            <li>Fotografía reciente tipo pasaporte</li>
+            <li>Reserva de vuelo de ida y vuelta</li>
+            <li>Reserva de alojamiento en Guinea Ecuatorial</li>
+            <li>Prueba de solvencia económica (extractos bancarios)</li>
+            <li>Certificado de vacunación contra la fiebre amarilla</li>
+            <li>Pago de la tasa consular en efectivo</li>
+          </ul>
+        </div>
+        <div>
+          <h3>VACUNAS Y SALUD</h3>
+          <div>
+            <p>Recomendadas: Fiebre amarilla (obligatoria), Hepatitis A, Tifoidea, Malaria (profilaxis recomendada)</p>
+          </div>
+        </div>
+
+      </div>
+
+
+    </div>
+
+    <!-- ========== INFORMACIÓN GENERAL ========== -->
+    <div class="informacion-general">
+      <h2 class="seccion-titulo">Información general de entrada</h2>
+      <p class="datosSuaves">Datos clave para todos los viajeros independientemente de su nacionalidad.</p>
+
+      <div class="req-grid">
+
+        <div class="req-card">
+          <h4>✈️ Aeropuertos de entrada</h4>
+          <div class="req-lista">
+            <div class="req-item"><div class="req-check">✓</div>Aeropuerto Internacional de Malabo (SSG)</div>
+            <div class="req-item"><div class="req-check">✓</div>Aeropuerto Internacional de Bata (BSG)</div>
+            <div class="req-item"><div class="req-check">✓</div>Aeropuerto de Corisco (OCS)</div>
+          </div>
+        </div>
+
+        <div class="req-card">
+          <h4>💰 Moneda</h4>
+          <div class="req-lista">
+            <div class="req-item"><div class="req-check" style="color:#C8871A;">$</div>Franco CFA (XAF)</div>
+            <div class="req-item"><div class="req-check" style="color:#C8871A;">$</div>También se acepta USD y EUR</div>
+            <div class="req-item"><div class="req-check" style="color:#C8871A;">$</div>Llevar efectivo para zonas rurales</div>
+          </div>
+        </div>
+
+        <div class="req-card">
+          <h4>📞 Números de emergencia</h4>
+          <div class="req-lista">
+            <div class="req-item"><div class="req-check" style="color:#1A4C8A;">📞</div>Policía: 113</div>
+            <div class="req-item"><div class="req-check" style="color:#1A4C8A;">🚑</div>Ambulancia: 114</div>
+            <div class="req-item"><div class="req-check" style="color:#1A4C8A;">🔥</div>Bomberos: 115</div>
+          </div>
+        </div>
+
+        <div class="req-card">
+          <h4>🏥 Hospitales principales</h4>
+          <div class="req-lista">
+            <div class="req-item"><div class="req-check" style="color:#A52A2A;">+</div>Hospital General de Malabo</div>
+            <div class="req-item"><div class="req-check" style="color:#A52A2A;">+</div>Hospital Regional de Bata</div>
+            <div class="req-item"><div class="req-check" style="color:#A52A2A;">+</div>Clínica Privada La Paz (Malabo)</div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- :::::::::::: EMBAJADAS ::::::::::::::: -->
+
+    <div style="margin-bottom:60px;">
+      <h2 class="seccion-titulo" style="font-size:26px;margin-bottom:6px;">Embajadas y consulados</h2>
+      <p style="color:var(--texto-suave);margin-bottom:4px;font-size:15px;">
+        Representaciones diplomáticas de Guinea Ecuatorial en el mundo.
+      </p>
+
+      <div class="embajadas-grid">
+
+        <div class="embajada-card">
+          <div class="embajada-pais">
+            <div class="embajada-bandera">🇪🇸</div>
+            <div>
+              <div class="embajada-nombre">España</div>
+              <div class="embajada-ciudad">Madrid</div>
+            </div>
+          </div>
+          <div class="embajada-dato"><span>📍</span> C/ Serrano 36, Madrid</div>
+          <div class="embajada-dato"><span>📞</span> +34 91 577 7906</div>
+          <div class="embajada-dato"><span>📧</span> embaguinea@embaguinea.es</div>
+          <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–14:00</div>
+        </div>
+
+        <div class="embajada-card">
+          <div class="embajada-pais">
+            <div class="embajada-bandera">🇫🇷</div>
+            <div>
+              <div class="embajada-nombre">Francia</div>
+              <div class="embajada-ciudad">París</div>
+            </div>
+          </div>
+          <div class="embajada-dato"><span>📍</span> 29 Bd de Courcelles, París</div>
+          <div class="embajada-dato"><span>📞</span> +33 1 4763 6000</div>
+          <div class="embajada-dato"><span>📧</span> ambaguineaparis@gmail.com</div>
+          <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–15:00</div>
+        </div>
+
+        <div class="embajada-card">
+          <div class="embajada-pais">
+            <div class="embajada-bandera">🇺🇸</div>
+            <div>
+              <div class="embajada-nombre">Estados Unidos</div>
+              <div class="embajada-ciudad">Washington D.C.</div>
+            </div>
+          </div>
+          <div class="embajada-dato"><span>📍</span> 2020 16th Street NW, DC</div>
+          <div class="embajada-dato"><span>📞</span> +1 202 518 5700</div>
+          <div class="embajada-dato"><span>📧</span> equatorialguinea@hotmail.com</div>
+          <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–17:00</div>
+        </div>
+
+        <div class="embajada-card">
+          <div class="embajada-pais">
+            <div class="embajada-bandera">🇨🇲</div>
+            <div>
+              <div class="embajada-nombre">Camerún</div>
+              <div class="embajada-ciudad">Yaundé</div>
+            </div>
+          </div>
+          <div class="embajada-dato"><span>📍</span> Rue 1776, Yaundé</div>
+          <div class="embajada-dato"><span>📞</span> +237 222 200 804</div>
+          <div class="embajada-dato"><span>📧</span> embageqcameroun@yahoo.fr</div>
+          <div class="embajada-dato"><span>🕐</span> Lun–Vie 8:00–15:00</div>
+        </div>
+
+        <div class="embajada-card">
+          <div class="embajada-pais">
+            <div class="embajada-bandera">🇳🇬</div>
+            <div>
+              <div class="embajada-nombre">Nigeria</div>
+              <div class="embajada-ciudad">Abuja</div>
+            </div>
+          </div>
+          <div class="embajada-dato"><span>📍</span> Plot 1, Diplomatic Zone, Abuja</div>
+          <div class="embajada-dato"><span>📞</span> +234 9 314 5000</div>
+          <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–15:00</div>
+        </div>
+
+        <div class="embajada-card">
+          <div class="embajada-pais">
+            <div class="embajada-bandera">🇬🇦</div>
+            <div>
+              <div class="embajada-nombre">Gabón</div>
+              <div class="embajada-ciudad">Libreville</div>
+            </div>
+          </div>
+          <div class="embajada-dato"><span>📍</span> Libreville, Boulevard Triomphal</div>
+          <div class="embajada-dato"><span>📞</span> +241 076 123 456</div>
+          <div class="embajada-dato"><span>🕐</span> Lun–Vie 8:30–14:30</div>
+        </div>
+
+      </div>
+    </div>
+
+  </div><!-- /contenedor -->
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-caja">
+
+        <div>
+          <!-- Logo -->
+                <a href="index.html" class="logo">
+                    <div class="logo-icono"><i class="fa-solid fa-earth-africa"></i></div>
+                    EGTourism
+                </a>
+          <p> Descubre el corazón verde de África</p>
+        </div>
+
+        <div>
+          <h4>Explorar</h4>
+          <a href="destinos.html"  class="footer-link">Destinos</a>
+          <a href="visados.html"   class="footer-link">Visados</a>
+          <a href="#"              class="footer-link">Directorio</a>
+          <a href="#"              class="footer-link">Experiencias</a>
+        </div>
+
+        <div>
+          <h4>Información</h4>
+          <a href="#" class="footer-link">info@egtourism.gq</a>
+          <a href="#" class="footer-link">+240 222 318 646</a>
+          <a href="#" class="footer-link">Registrar tu negocio</a>
+          <a href="#" class="footer-link">Política de privacidad</a>
+        </div>
+
+      </div>
+      <div class="footer-copy">
+        © 2025 EGTourism. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
