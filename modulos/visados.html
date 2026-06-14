@@ -45,9 +45,6 @@
   <section class="page-hero visa-hero">
     <div class="contenedor">
       <div class="page-hero-inner">
-        <p style="font-size:13px;color:rgba(255,255,255,0.6);margin-bottom:8px;">
-          <a href="../index.html" style="color:rgba(255,255,255,0.6);">Inicio</a> › Visados
-        </p>
         <h1>Visados y requisitos de entrada</h1>
         <p>Selecciona tu país para ver exactamente qué necesitas para viajar a Guinea Ecuatorial.</p>
       </div>
@@ -57,23 +54,23 @@
   <!-- ========== CONTENIDO ========== -->
   <div class="contenedor">
 
-    <!-- Selector de país -->
+    <!-- Seleccionar país -->
     <div class="menu-visa">
       <h2>¿De qué país vienes?</h2>
       <p>Selecciona tu país de origen y verás al instante los documentos y requisitos exactos.</p>
 
       <select class="select-pais" id="select-pais">
-        <option value="">— Selecciona tu país de origen —</option>
+        <option value="">Selecciona tu país de origen </option>
         <optgroup label="América">
-          <option value="eeuu">🇺🇸 Estados Unidos</option>
+          <option value="eeuu"> Estados Unidos</option>
         </optgroup>
         <optgroup label="Europa">
-          <option value="espana">🇪🇸 España</option>
-          <option value="francia">🇫🇷 Francia</option>
-          <option value="alemania">🇩🇪 Alemania</option>
+          <option value="espana"> España</option>
+          <option value="francia"> Francia</option>
+          <option value="alemania"> Alemania</option>
         </optgroup>
         <optgroup label="África">
-          <option value="camerun">🇨🇲 Camerún (CEMAC)</option>
+          <option value="camerun"> Camerún </option>
         </optgroup>
       </select>
 
@@ -81,50 +78,10 @@
       <div class="resultado-visa" id="resultado-visa"></div>
     </div>
 
+    <!-- El contenido de resultado será inyectado dinámicamente por JavaScript -->
     <div class="contenedor">
-      <div class="resultado-visa" id="resultado-visa">
-        <h2>US Estados Unidos</h2>
-        <div class="req-visa">
-          <h1> Solicitarlo en la Embajada de Guinea Ecuatorial en Washington DC. Tiempo de tramitación: 5-10 días hábiles</h1>
-        </div>
-        <div class="datos-visa">
-          <div>
-            <h3>DURACIÓN</h3>
-            <p>Visa de turista: 30 días (prorrogable a 90 días)</p>
-          </div>
-          <div>
-            <h3>COSTE</h3>
-            <p>Visa de turista: $100 USD (pago en efectivo en la embajada)</p>
-          </div>
-          <div>
-            <h3>REQUISITOS</h3>
-            <p>8 documentos</p>
-          </div>
-
-        </div>
-        <div>
-          <h3>DOCUMENTOS REQUERIDOS</h3>
-          <ul>
-            <li>Pasaporte válido con al menos 6 meses de vigencia</li>
-            <li>Formulario de solicitud de visa completado</li>
-            <li>Fotografía reciente tipo pasaporte</li>
-            <li>Reserva de vuelo de ida y vuelta</li>
-            <li>Reserva de alojamiento en Guinea Ecuatorial</li>
-            <li>Prueba de solvencia económica (extractos bancarios)</li>
-            <li>Certificado de vacunación contra la fiebre amarilla</li>
-            <li>Pago de la tasa consular en efectivo</li>
-          </ul>
-        </div>
-        <div>
-          <h3>VACUNAS Y SALUD</h3>
-          <div>
-            <p>Recomendadas: Fiebre amarilla (obligatoria), Hepatitis A, Tifoidea, Malaria (profilaxis recomendada)</p>
-          </div>
-        </div>
-
-      </div>
-
-
+      <!-- Mantener un único contenedor donde se mostrará la información -->
+      <div class="resultado-visa" id="resultado-visa"></div>
     </div>
 
     <!-- ========== INFORMACIÓN GENERAL ========== -->
@@ -135,7 +92,7 @@
       <div class="req-grid">
 
         <div class="req-card">
-          <h4>✈️ Aeropuertos de entrada</h4>
+          <h4><i class="fa-solid fa-jet-fighter"></i> Aeropuertos de entrada</h4>
           <div class="req-lista">
             <div class="req-item"><div class="req-check">✓</div>Aeropuerto Internacional de Malabo (SSG)</div>
             <div class="req-item"><div class="req-check">✓</div>Aeropuerto Internacional de Bata (BSG)</div>
@@ -144,7 +101,7 @@
         </div>
 
         <div class="req-card">
-          <h4>💰 Moneda</h4>
+          <h4><i class="fa-solid fa-dollar-sign"></i>Moneda</h4>
           <div class="req-lista">
             <div class="req-item"><div class="req-check" style="color:#C8871A;">$</div>Franco CFA (XAF)</div>
             <div class="req-item"><div class="req-check" style="color:#C8871A;">$</div>También se acepta USD y EUR</div>
@@ -153,7 +110,7 @@
         </div>
 
         <div class="req-card">
-          <h4>📞 Números de emergencia</h4>
+          <h4><i class="fa-solid fa-phone"></i> Números de emergencia</h4>
           <div class="req-lista">
             <div class="req-item"><div class="req-check" style="color:#1A4C8A;">📞</div>Policía: 113</div>
             <div class="req-item"><div class="req-check" style="color:#1A4C8A;">🚑</div>Ambulancia: 114</div>
@@ -162,7 +119,7 @@
         </div>
 
         <div class="req-card">
-          <h4>🏥 Hospitales principales</h4>
+          <h4><i class="fa-solid fa-hospital"></i> Hospitales principales</h4>
           <div class="req-lista">
             <div class="req-item"><div class="req-check" style="color:#A52A2A;">+</div>Hospital General de Malabo</div>
             <div class="req-item"><div class="req-check" style="color:#A52A2A;">+</div>Hospital Regional de Bata</div>
@@ -191,9 +148,9 @@
               <div class="embajada-ciudad">Madrid</div>
             </div>
           </div>
-          <div class="embajada-dato"><span>📍</span> C/ Serrano 36, Madrid</div>
-          <div class="embajada-dato"><span>📞</span> +34 91 577 7906</div>
-          <div class="embajada-dato"><span>📧</span> embaguinea@embaguinea.es</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-location-arrow"></i></span> C/ Serrano 36, Madrid</div>
+          <div class="embajada-dato"><span> <i class="fa-solid fa-phone"></i> </span> +34 91 577 7906</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-envelope"></i></span> embaguinea@embaguinea.es</div>
           <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–14:00</div>
         </div>
 
@@ -205,9 +162,9 @@
               <div class="embajada-ciudad">París</div>
             </div>
           </div>
-          <div class="embajada-dato"><span>📍</span> 29 Bd de Courcelles, París</div>
-          <div class="embajada-dato"><span>📞</span> +33 1 4763 6000</div>
-          <div class="embajada-dato"><span>📧</span> ambaguineaparis@gmail.com</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-location-arrow"></i></span> 29 Bd de Courcelles, París</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-phone"></i></span> +33 1 4763 6000</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-envelope"></i></span> ambaguineaparis@gmail.com</div>
           <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–15:00</div>
         </div>
 
@@ -219,9 +176,9 @@
               <div class="embajada-ciudad">Washington D.C.</div>
             </div>
           </div>
-          <div class="embajada-dato"><span>📍</span> 2020 16th Street NW, DC</div>
-          <div class="embajada-dato"><span>📞</span> +1 202 518 5700</div>
-          <div class="embajada-dato"><span>📧</span> equatorialguinea@hotmail.com</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-location-arrow"></i></span> 2020 16th Street NW, DC</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-phone"></i></span> +1 202 518 5700</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-envelope"></i></span> equatorialguinea@hotmail.com</div>
           <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–17:00</div>
         </div>
 
@@ -233,9 +190,9 @@
               <div class="embajada-ciudad">Yaundé</div>
             </div>
           </div>
-          <div class="embajada-dato"><span>📍</span> Rue 1776, Yaundé</div>
-          <div class="embajada-dato"><span>📞</span> +237 222 200 804</div>
-          <div class="embajada-dato"><span>📧</span> embageqcameroun@yahoo.fr</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-location-arrow"></i></span> Rue 1776, Yaundé</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-phone"></i></span> +237 222 200 804</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-envelope"></i></span> embageqcameroun@yahoo.fr</div>
           <div class="embajada-dato"><span>🕐</span> Lun–Vie 8:00–15:00</div>
         </div>
 
@@ -247,8 +204,8 @@
               <div class="embajada-ciudad">Abuja</div>
             </div>
           </div>
-          <div class="embajada-dato"><span>📍</span> Plot 1, Diplomatic Zone, Abuja</div>
-          <div class="embajada-dato"><span>📞</span> +234 9 314 5000</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-location-arrow"></i></span> Plot 1, Diplomatic Zone, Abuja</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-phone"></i></span> +234 9 314 5000</div>
           <div class="embajada-dato"><span>🕐</span> Lun–Vie 9:00–15:00</div>
         </div>
 
@@ -260,12 +217,12 @@
               <div class="embajada-ciudad">Libreville</div>
             </div>
           </div>
-          <div class="embajada-dato"><span>📍</span> Libreville, Boulevard Triomphal</div>
-          <div class="embajada-dato"><span>📞</span> +241 076 123 456</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-location-arrow"></i></span> Libreville, Boulevard Triomphal</div>
+          <div class="embajada-dato"><span><i class="fa-solid fa-phone"></i></span> +241 076 123 456</div>
           <div class="embajada-dato"><span>🕐</span> Lun–Vie 8:30–14:30</div>
         </div>
 
-      </div>
+      </div> 
     </div>
 
   </div><!-- /contenedor -->

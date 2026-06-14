@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Directorio de Servicios — EGTourism</title>
+  <meta name="description" content="Hoteles, restaurantes, guías certificados y transporte en Guinea Ecuatorial. Encuentra y reserva los mejores servicios turísticos del país." />
+  <link rel="stylesheet" href="css/directorio.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css" />
+  
+</head>
+<body>
+
+  <!-- ::::::::::   NAVBAR ::::::::::::  -->
+
+  <header class="navbar">
+    <div class="container">
+      <nav class="navbar-inner">
+        <a href="index.html" class="logo">
+          <div class="logo-icono"><i class="fa-solid fa-earth-africa"></i></div>
+          EGTourism
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="index.html"    class="nav-link">Inicio</a></li>
+          <li><a href="./modulos/destinos.html" class="nav-link">Destinos</a></li>
+          <li><a href="/modulos/visados.html"  class="nav-link">Visados</a></li>
+          <li><a href="/directorio.html" class="nav-link activo">Directorio</a></li>
+        </ul>
+
+        <div style="display:flex;align-items:center;gap:12px;">
+          <div class="idioma-selector">
+            <button class="btn-idioma activo" data-lang="es">ES</button>
+            <button class="btn-idioma"        data-lang="en">EN</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+
+  </header>
+  
+  <!-- ::::::  HERO  :::::: -->
+
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-inner">
+        <h1>Directorio de Servicios</h1>
+        <p>Hoteles, restaurantes, guías certificados y transporte en Guinea Ecuatorial. Todos verificados por EGTourism.</p>
+        <div class="hero-badges">
+          <span class="hero-badge"><i class="ti ti-building" aria-hidden="true"></i> 12 Hoteles</span>
+          <span class="hero-badge"><i class="ti ti-tools-kitchen-2" aria-hidden="true"></i> 18 Restaurantes</span>
+          <span class="hero-badge"><i class="ti ti-map-pin" aria-hidden="true"></i> 9 Guías certificados</span>
+          <span class="hero-badge"><i class="ti ti-car" aria-hidden="true"></i> 6 Empresas de transporte</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!--:::::: BARRA DE HERRAMIENTAS STICKY :::: -->
+
+  <div class="toolbar">
+    <div class="container">
+      <div class="toolbar-inner">
+
+        <!-- Buscador -->
+        <div class="buscador">
+          <i class="ti ti-search" aria-hidden="true"></i>
+          <input
+            type="search"
+            id="buscador-input"
+            placeholder="Buscar hotel, guía, restaurante..."
+            aria-label="Buscar servicios"
+          />
+        </div>
+
+        <!-- Pills de categoría -->
+        <div class="filtros-pills" role="group" aria-label="Filtrar por categoría">
+          <button class="pill activo" data-cat="todos">
+            <i class="ti ti-layout-grid" aria-hidden="true"></i> Todos
+          </button>
+          <button class="pill" data-cat="hotel">
+            <i class="ti ti-building" aria-hidden="true"></i> Hoteles
+          </button>
+          <button class="pill" data-cat="restaurante">
+            <i class="ti ti-tools-kitchen-2" aria-hidden="true"></i> Restaurantes
+          </button>
+          <button class="pill" data-cat="guia">
+            <i class="ti ti-map-pin" aria-hidden="true"></i> Guías
+          </button>
+          <button class="pill" data-cat="transporte">
+            <i class="ti ti-car" aria-hidden="true"></i> Transporte
+          </button>
+        </div>
+
+        <!-- Selects de filtro -->
+        <select class="select-filtro" id="filtro-orden" aria-label="Ordenar resultados">
+          <option value="rating">⭐ Mejor valorados</option>
+          <option value="precio_asc">↑ Precio: menor a mayor</option>
+          <option value="precio_desc">↓ Precio: mayor a menor</option>
+          <option value="nombre">🔤 Nombre A–Z</option>
+        </select>
+
+        <!-- Vista toggle -->
+        <div class="vista-toggle" aria-label="Cambiar vista">
+          <button class="btn-vista activo" data-vista="grid" title="Vista cuadrícula" aria-label="Vista cuadrícula">
+            <i class="ti ti-layout-grid" aria-hidden="true"></i>
+          </button>
+          <button class="btn-vista" data-vista="lista" title="Vista lista" aria-label="Vista lista">
+            <i class="ti ti-layout-list" aria-hidden="true"></i>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       LAYOUT PRINCIPAL: GRID + MAPA
+  ══════════════════════════════════════ -->
+  <div class="container">
+    <div class="dir-layout">
+
+      <!-- ── COLUMNA IZQUIERDA: TARJETAS ── -->
+      <div>
+        <div class="servicios-header">
+          <p class="servicios-count" id="count-servicios">
+            <strong>12</strong> servicios encontrados
+          </p>
+        </div>
+
+        <div class="servicios-grid" id="servicios-grid" role="list" aria-label="Listado de servicios turísticos">
+          <!-- Renderizado por JavaScript -->
+        </div>
+      </div>
+
+      <!-- COLUMNA DERECHA: mapa eliminado -->
+
+    </div>
+
+    <!-- ══════════════════════════════════════
+         BANNER CTA — REGISTRAR NEGOCIO
+    ══════════════════════════════════════ -->
+    <div class="cta-registro">
+      <div>
+        <h3>¿Tienes un negocio turístico en Guinea Ecuatorial?</h3>
+        <p>
+          Regístra tu hotel, restaurante, servicio de guía o transporte en EGTourism
+          y llega a miles de turistas internacionales. El plan básico es completamente gratuito.
+        </p>
+      </div>
+      <button class="btn-cta" onclick="abrirModal()">
+        <i class="ti ti-plus" aria-hidden="true"></i>
+        Registrar mi negocio
+      </button>
+    </div>
+
+  </div><!-- /container -->
+
+  <!-- ══════════════════════════════════════
+       MODAL — REGISTRO DE NEGOCIO (FREEMIUM)
+  ══════════════════════════════════════ -->
+  <div class="overlay" id="overlay-registro" role="dialog" aria-modal="true" aria-labelledby="modal-titulo">
+    <div class="modal">
+
+      <div class="modal-header">
+        <h2 id="modal-titulo">
+          <i class="ti ti-building-store" aria-hidden="true"></i>
+          Registrar mi negocio
+        </h2>
+        <button class="btn-cerrar" onclick="cerrarModal()" aria-label="Cerrar">
+          <i class="ti ti-x" aria-hidden="true"></i>
+        </button>
+      </div>
+
+      <div class="modal-cuerpo">
+
+        <!-- Selección de plan -->
+        <p style="font-size:14px;color:var(--texto-suave);margin-bottom:16px;">
+          Elige el plan que mejor se adapte a tu negocio:
+        </p>
+
+        <div class="planes-grid">
+
+          <div class="plan-card" data-plan="basico" onclick="seleccionarPlan('basico')" role="radio" aria-checked="false" tabindex="0">
+            <div class="plan-nombre">🆓 Básico</div>
+            <div class="plan-precio">0€ <small>/mes</small></div>
+            <ul class="plan-lista">
+              <li>Perfil en el directorio</li>
+              <li>Nombre, ubicación y teléfono</li>
+              <li>1 foto del negocio</li>
+              <li>Categoría y descripción</li>
+            </ul>
+          </div>
+
+          <div class="plan-card popular seleccionado" data-plan="premium" onclick="seleccionarPlan('premium')" role="radio" aria-checked="true" tabindex="0">
+            <div class="plan-nombre">⭐ Premium</div>
+            <div class="plan-precio">20€ <small>/mes</small></div>
+            <ul class="plan-lista">
+              <li>Todo lo del plan básico</li>
+              <li>Posición destacada en búsquedas</li>
+              <li>Galería de hasta 10 fotos</li>
+              <li>Botón de reserva directo</li>
+              <li>Insignia "Verificado" en el mapa</li>
+              <li>Estadísticas de visitas</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Formulario de registro -->
+        <form onsubmit="enviarRegistro(event)" novalidate>
+
+          <div class="form-grid">
+
+            <div class="form-grupo">
+              <label for="reg-nombre">Nombre del negocio *</label>
+              <input class="form-input" type="text" id="reg-nombre" placeholder="Ej: Hotel Bahía Malabo" required />
+            </div>
+
+            <div class="form-grupo">
+              <label for="reg-categoria">Categoría *</label>
+              <select class="form-select" id="reg-categoria" required>
+                <option value="">— Seleccionar —</option>
+                <option value="hotel">🏨 Hotel / Alojamiento</option>
+                <option value="restaurante">🍽 Restaurante / Cafetería</option>
+                <option value="guia">🧭 Guía turístico</option>
+                <option value="transporte">🚗 Transporte / Alquiler</option>
+              </select>
+            </div>
+
+            <div class="form-grupo">
+              <label for="reg-email">Email de contacto *</label>
+              <input class="form-input" type="email" id="reg-email" placeholder="negocio@ejemplo.gq" required />
+            </div>
+
+            <div class="form-grupo">
+              <label for="reg-telefono">Teléfono</label>
+              <input class="form-input" type="tel" id="reg-telefono" placeholder="+240 222 000 000" />
+            </div>
+
+            <div class="form-grupo">
+              <label for="reg-ubicacion">Ubicación / Ciudad *</label>
+              <select class="form-select" id="reg-ubicacion" required>
+                <option value="">— Seleccionar —</option>
+                <option value="malabo">Malabo, Bioko Norte</option>
+                <option value="sipopo">Sipopo, Bioko Norte</option>
+                <option value="bata">Bata, Litoral</option>
+                <option value="ebebiyin">Ebebiyín, Centro Sur</option>
+                <option value="ciudad_paz">Ciudad de la Paz, Djibloho</option>
+                <option value="corisco">Isla de Corisco</option>
+                <option value="otro">Otra ubicación</option>
+              </select>
+            </div>
+
+            <div class="form-grupo">
+              <label for="reg-precio">Rango de precios</label>
+              <select class="form-select" id="reg-precio">
+                <option value="">— Seleccionar —</option>
+                <option value="bajo">💚 Económico (hasta 30€)</option>
+                <option value="medio">🟡 Medio (30–80€)</option>
+                <option value="alto">🟠 Premium (80€+)</option>
+              </select>
+            </div>
+
+            <div class="form-grupo full">
+              <label for="reg-descripcion">Descripción del negocio *</label>
+              <textarea class="form-textarea" id="reg-descripcion"
+                placeholder="Describe brevemente tu negocio, servicios que ofreces y qué te hace especial..."
+                required></textarea>
+              <span class="form-hint">Mínimo 50 caracteres. Aparecerá en tu perfil del directorio.</span>
+            </div>
+
+            <div class="form-grupo full">
+              <label for="reg-sitio">Sitio web (opcional)</label>
+              <input class="form-input" type="url" id="reg-sitio" placeholder="https://mi-negocio.gq" />
+            </div>
+
+          </div>
+
+          <div style="background:var(--arena);border-radius:var(--radio-md);padding:12px 16px;margin-top:4px;font-size:13px;color:var(--texto-suave);line-height:1.6;">
+            <i class="ti ti-info-circle" aria-hidden="true"></i>
+            Tu solicitud será revisada por el equipo de EGTourism en un plazo de 24–48 horas.
+            El plan Premium incluye 30 días de prueba gratuita.
+          </div>
+
+          <button type="submit" class="btn-registrar">
+            <i class="ti ti-send" aria-hidden="true"></i>
+            Enviar solicitud de registro
+          </button>
+
+        </form>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════════════════════
+       FOOTER
+  ══════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logo">
+            <div style="width:32px;height:32px;background:#1B5E35;border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:16px;">🗺</div>
+            EGTourism
+          </div>
+          <p>Descubre el corazón verde de África</p>
+        </div>
+        <div>
+          <h4>Explorar</h4>
+          <a href="index.html"      class="footer-link">Inicio</a>
+          <a href="modulos/destinos.html"   class="footer-link">Destinos</a>
+          <a href="modulos/visados.html"    class="footer-link">Visados</a>
+          <a href="directorio.html" class="footer-link">Directorio</a>
+        </div>
+        <div>
+          <h4>Para negocios</h4>
+          <a href="#" onclick="abrirModal();return false;" class="footer-link">Registrar mi negocio</a>
+          <a href="#" class="footer-link">Plan Premium</a>
+          <a href="#" class="footer-link">info@egtourism.gq</a>
+          <a href="#" class="footer-link">+240 222 318 646</a>
+        </div>
+      </div>
+      <div class="footer-copy">
+        © 2025 EGTourism. Todos los derechos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/directorio.js"></script>
+
+</body>
+</html>

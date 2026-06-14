@@ -1,2 +1,58 @@
+{
+	"eeuu": {
+		"titulo": "Estados Unidos",
+		"resumen": "Solicitarlo en la Embajada de Guinea Ecuatorial en Washington D.C. Tiempo de tramitación: 5-10 días hábiles.",
+		"duracion": "Visa de turista: 30 días (prorrogable a 90 días)",
+		"coste": "Visa de turista: $100 USD (pago en efectivo en la embajada)",
+		"requisitos": "8 documentos",
+		"documentos": [
+			"Pasaporte válido con al menos 6 meses de vigencia",
+			"Formulario de solicitud de visa completado",
+			"Fotografía reciente tipo pasaporte",
+			"Reserva de vuelo de ida y vuelta",
+			"Reserva de alojamiento en Guinea Ecuatorial",
+			"Prueba de solvencia económica (extractos bancarios)",
+			"Certificado de vacunación contra la fiebre amarilla",
+			"Pago de la tasa consular en efectivo"
+		],
+		"vacunas": "Recomendadas: Fiebre amarilla (obligatoria), Hepatitis A, Tifoidea, Malaria (profilaxis recomendada)"
+	},
+	"espana": {
+		"titulo": "España",
+		"resumen": "Solicitar en la Embajada/Consulado más cercano. Tiempo estimado: 5-10 días hábiles.",
+		"duracion": "Visa de turista: 30 días",
+		"coste": "Consultar con la representación diplomática",
+		"requisitos": "Documentos estándar",
+		"documentos": ["Pasaporte", "Formulario", "Fotografías", "Reserva de vuelo", "Reserva de alojamiento"],
+		"vacunas": "Fiebre amarilla recomendada/obligatoria en algunos casos"
+	},
+	"francia": {
+		"titulo": "Francia",
+		"resumen": "Solicitar en la Embajada. Revisar requisitos específicos.",
+		"duracion": "Visa de turista: 30 días",
+		"coste": "Consultar",
+		"requisitos": "Verificar en la embajada",
+		"documentos": ["Pasaporte", "Formulario", "Fotografías"],
+		"vacunas": "Fiebre amarilla"
+	},
+	"alemania": {
+		"titulo": "Alemania",
+		"resumen": "Solicitar en la Embajada. Plazos variables.",
+		"duracion": "Visa de turista: 30 días",
+		"coste": "Consultar",
+		"requisitos": "Verificar en la embajada",
+		"documentos": ["Pasaporte", "Formulario"],
+		"vacunas": "Fiebre amarilla"
+	},
+	"camerun": {
+		"titulo": "Camerún",
+		"resumen": "Solicitar en la representación local. Plazo: 3-7 días hábiles.",
+		"duracion": "Visa de turista: 30 días",
+		"coste": "Consultar",
+		"requisitos": "Documentación local",
+		"documentos": ["Pasaporte", "Formulario", "Fotografías"],
+		"vacunas": "Fiebre amarilla obligatoria"
+	}
+}
 
 
